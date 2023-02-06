@@ -3,3 +3,13 @@
 ### [Se Målpind](https://github.com/Tinghus/Studieteknik/wiki/M%C3%A5lpinde)
 
 Markdown: [Tutorial](https://www.markdowntutorial.com/)
+
+* [Italics and bold](https://gyazo.com/d0c276f3693da93373dbd7fab9f7ef9b)
+* [Headers](https://gyazo.com/8bf643b80b15be382b063e0e05505472)
+* [Links](https://gyazo.com/16f32cda59b8bd4878339e9efb23acbe)
+* [Images](https://gyazo.com/4c53958a6c0ab981376349dceda767f0)
+* [Blockquotes](https://gyazo.com/44f09f0e55dee94ef11c037b9d9e912b)
+* [Lists](https://gyazo.com/9f449f9a3a6a80537ce1ef389d873b41)
+* [Paragraphs](https://gyazo.com/1083a8e864eb86260c2bd22d0c668f8d)
+
+[My Board]()
