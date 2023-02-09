@@ -13,3 +13,29 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Paragraphs](https://gyazo.com/1083a8e864eb86260c2bd22d0c668f8d)
 
 [My Board](https://github.com/users/Tinghus/projects/1)
+
+## Software development model
+* Waterfall
+* Agile
+* Waterfall
+
+
+## Userstory
+* Goal: Allow teachers and students to gain an overview over which students and teachers that associated with each course.
+
+* Initiator:
+  * Primary: Teacher
+  * Secondary: Student
+
+Description: Based on search parameters the actor will get an overview over which course the subject is a part of.
+
+Limitations: No partial search patterns implemented.
+
+Success: If a match is found the correlated data is successfully retrieved
+Error: A valid match does not return data, or data is returned with no valid match
+
+
+##Cases:
+* [Search students]()
+* [Search teachers]()
+* [Search courses]()
