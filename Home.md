@@ -36,6 +36,6 @@ Error: A valid match does not return data, or data is returned with no valid mat
 
 
 ### Cases:
-* [Search students]()
-* [Search teachers]()
-* [Search courses]()
+* [Search students](https://github.com/Tinghus/Studieteknik/wiki/Search-by-student)
+* [Search teachers](https://github.com/Tinghus/Studieteknik/wiki/Search-by-teacher)
+* [Search courses](https://github.com/Tinghus/Studieteknik/wiki/Search-by-course)
