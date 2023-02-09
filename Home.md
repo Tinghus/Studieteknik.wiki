@@ -35,7 +35,7 @@ Success: If a match is found the correlated data is successfully retrieved
 Error: A valid match does not return data, or data is returned with no valid match
 
 
-##Cases:
+### Cases:
 * [Search students]()
 * [Search teachers]()
 * [Search courses]()
