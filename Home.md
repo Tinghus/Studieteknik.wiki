@@ -27,12 +27,12 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
   * Primary: Teacher
   * Secondary: Student
 
-Description: Based on search parameters the actor will get an overview over which course the subject is a part of.
+* Description: Based on search parameters the actor will get an overview over which course the subject is a part of.
 
-Limitations: No partial search patterns implemented.
+* Limitations: No partial search patterns implemented.
 
-Success: If a match is found the correlated data is successfully retrieved
-Error: A valid match does not return data, or data is returned with no valid match
+* Success: If a match is found the correlated data is successfully retrieved
+* Error: A valid match does not return data, or data is returned with no valid match
 
 
 ### Cases:
