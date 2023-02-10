@@ -15,7 +15,7 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 [My Board](https://github.com/users/Tinghus/projects/1)
 
 ## 10 steps to earning better grades
-  [Notes]()
+  [Notes](https://github.com/Tinghus/Studieteknik/wiki/10-Steps-to-earning-better-grades-(notes))
 
 ## Software development model
 * Waterfall
