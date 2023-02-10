@@ -50,3 +50,9 @@
   * Finalize preparation with a practice run before the test, considering location and time constraints.
 
 ### Step 9
+  * Do a Brain Dump
+  * Take time to define a focus for your paper and come up with guiding questions to answer.
+  * Avoid research recursion syndrome.
+  * Write an awful first draft, focus on getting your ideas on paper.
+  * Edit ruthlessly
+
