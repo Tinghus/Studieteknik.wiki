@@ -56,3 +56,7 @@
   * Write an awful first draft, focus on getting your ideas on paper.
   * Edit ruthlessly
 
+### Step 10
+  * Get to know everyone, set up goals, establish expectations, and create communication channels.
+  * Communicate regularly and effectively with group members.
+  * Utilize technology, such as project management tools, to keep track of progress and ensure accountability.
